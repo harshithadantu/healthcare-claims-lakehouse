@@ -1,0 +1,33 @@
+bundle:
+  name: "bundle_healthcare_claims_lakehouse"
+
+include:
+  - resources/*.yml
+  - resources/*/*.yml
+
+variables:
+  catalog:
+    description: "Unity Catalog name"
+    default: workspace
+
+  schema:
+    description: "Target schema for deployment"
+
+targets:
+  dev:
+    mode: development
+    default: true
+    variables:
+      schema: claims_dev
+    workspace:
+      host: https://dbc-a54b9e87-ebdc.cloud.databricks.com
+
+  prod:
+    mode: production
+    variables:
+      schema: claims_prod
+    workspace:
+      host: https://dbc-a54b9e87-ebdc.cloud.databricks.com
+      root_path: /Users/harshithadantu@gmail.com/.bundle/${bundle.name}/${bundle.target}
+    run_as:
+      user_name: harshithadantu@gmail.com
