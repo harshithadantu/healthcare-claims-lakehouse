@@ -1,0 +1,8 @@
+claim_id,member_id,provider_id,claim_type,service_date,submission_date,diagnosis_code,procedure_code,billed_amount,allowed_amount,paid_amount,claim_status,revision,source_system,updated_at
+C1001,M1,P101,Outpatient,2026-11-25,2026-12-01,J06.9,99213,300.00,250.00,220.00,Paid,2,Billing_DB,2026-12-02 08:00:00
+C1004,M4,P101,Outpatient,2026-11-24,2026-12-01,J02.9,99213,150.00,100.00,90.00,Paid,2,Billing_DB,2026-12-02 08:05:00
+C1011,M2,P102,Outpatient,2026-11-25,2026-12-01,J02.9,99213,180.00,150.00,120.00,Paid,2,Billing_DB,2026-12-02 08:10:00
+C1012,M5,P104,Emergency,2026-12-01,2026-12-02,R07.9,99284,1500.00,1300.00,1100.00,Paid,1,Billing_DB,2026-12-02 08:15:00
+C1013,M6,P103,Outpatient,2026-12-01,2026-12-02,I10,99214,400.00,350.00,300.00,Paid,1,Billing_DB,2026-12-02 08:20:00
+C1014,M8,P105,Inpatient,2026-12-01,2026-12-02,E11.9,99223,6500.00,6000.00,0.00,Pending,1,Billing_DB,2026-12-02 08:25:00
+C1002,M2,P102,Inpatient,2026-11-20,2026-12-01,I10,99223,5000.00,4500.00,4000.00,Paid,1,Billing_DB,2026-12-01 08:05:00
